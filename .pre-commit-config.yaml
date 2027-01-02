@@ -42,7 +42,7 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: v0.4.2
+    rev: v0.4.4
     hooks:
       - id: rumdl
         # "--fix"
@@ -50,7 +50,7 @@ repos:
       - id: rumdl-fmt
 
   - repo: https://github.com/owenlamont/ryl-pre-commit
-    rev: v0.30.1
+    rev: v0.31.0
     hooks:
       - id: ryl-check
         args:
